@@ -1,0 +1,123 @@
+{
+  "features": [
+    "GENDER",
+    "age",
+    "Alanine_aminotransferase__Enzymatic_activity/volume__in_Serum_or_Plasma",
+    "Aspartate_aminotransferase__Enzymatic_activity/volume__in_Serum_or_Plasma",
+    "Creatinine__Mass/volume__in_Blood",
+    "Creatinine__Mass/volume__in_Serum_or_Plasma",
+    "Glomerular_filtration_rate__Volume_Rate/Area__in_Serum_or_Plasma_by_Creatinine-based_formula_(MDRD)/1.73_sq_M",
+    "Microalbumin/Creatinine__Mass_Ratio__in_Urine",
+    "Awaiting_transplantation_of_kidney_(situation)",
+    "Chronic_kidney_disease_stage_1_(disorder)",
+    "Chronic_kidney_disease_stage_2_(disorder)",
+    "Chronic_kidney_disease_stage_3_(disorder)",
+    "Chronic_kidney_disease_stage_4_(disorder)",
+    "Diabetes_mellitus_due_to_cystic_fibrosis_(disorder)",
+    "Diabetes_mellitus_type_2_(disorder)",
+    "Disorder_of_kidney_due_to_diabetes_mellitus_(disorder)",
+    "Essential_hypertension_(disorder)",
+    "Microalbuminuria_due_to_type_2_diabetes_mellitus_(disorder)",
+    "Neuropathy_due_to_type_2_diabetes_mellitus_(disorder)",
+    "Nonproliferative_diabetic_retinopathy_due_to_type_II_diabetes_mellitus",
+    "Proteinuria_due_to_type_2_diabetes_mellitus_(disorder)",
+    "Allergic_disposition_(finding)",
+    "Animal_dander_(substance)",
+    "Aspirin",
+    "Bee_venom_(substance)",
+    "Cow's_milk_(substance)",
+    "Eggs_(edible)_(substance)",
+    "Glycine_max_(substance)",
+    "Grass_pollen_(substance)",
+    "House_dust_mite_(organism)",
+    "Latex_(substance)",
+    "Lisinopril",
+    "Mold_(organism)",
+    "Peanut_(substance)",
+    "Penicillin_V",
+    "Shellfish_(substance)",
+    "Sulfamethoxazole_/_Trimethoprim",
+    "Tree_nut_(substance)",
+    "Tree_pollen_(substance)",
+    "Wheat_(substance)",
+    "Alanine_aminotransferase__Enzymatic_activity/volume__in_Serum_or_Plasma_missing",
+    "Aspartate_aminotransferase__Enzymatic_activity/volume__in_Serum_or_Plasma_missing",
+    "Creatinine__Mass/volume__in_Blood_missing",
+    "Creatinine__Mass/volume__in_Serum_or_Plasma_missing",
+    "Glomerular_filtration_rate__Volume_Rate/Area__in_Serum_or_Plasma_by_Creatinine-based_formula_(MDRD)/1.73_sq_M_missing",
+    "Microalbumin/Creatinine__Mass_Ratio__in_Urine_missing",
+    "drugA_freq",
+    "drugB_freq"
+  ],
+  "optimal_threshold": 0.4804,
+  "test_metrics": {
+    "AUPRC": 0.8508,
+    "AUROC": 0.9692,
+    "BrierScore": 0.0332,
+    "F1Score": 0.7619,
+    "Recall": 0.7111,
+    "Precision": 0.8205
+  },
+  "top_features": [
+    {
+      "feature": "GENDER",
+      "importance": 0.0819
+    },
+    {
+      "feature": "drugA_freq",
+      "importance": 0.0729
+    },
+    {
+      "feature": "Chronic_kidney_disease_stage_2_(disorder)",
+      "importance": 0.0714
+    },
+    {
+      "feature": "drugB_freq",
+      "importance": 0.0713
+    },
+    {
+      "feature": "Penicillin_V",
+      "importance": 0.0527
+    },
+    {
+      "feature": "Creatinine__Mass/volume__in_Blood",
+      "importance": 0.0431
+    },
+    {
+      "feature": "Aspartate_aminotransferase__Enzymatic_activity/volume__in_Serum_or_Plasma_missing",
+      "importance": 0.043
+    },
+    {
+      "feature": "age",
+      "importance": 0.0414
+    },
+    {
+      "feature": "Nonproliferative_diabetic_retinopathy_due_to_type_II_diabetes_mellitus",
+      "importance": 0.0402
+    },
+    {
+      "feature": "Essential_hypertension_(disorder)",
+      "importance": 0.0376
+    },
+    {
+      "feature": "Aspartate_aminotransferase__Enzymatic_activity/volume__in_Serum_or_Plasma",
+      "importance": 0.0329
+    },
+    {
+      "feature": "Glomerular_filtration_rate__Volume_Rate/Area__in_Serum_or_Plasma_by_Creatinine-based_formula_(MDRD)/1.73_sq_M",
+      "importance": 0.0295
+    },
+    {
+      "feature": "Grass_pollen_(substance)",
+      "importance": 0.0289
+    },
+    {
+      "feature": "Shellfish_(substance)",
+      "importance": 0.0284
+    },
+    {
+      "feature": "Creatinine__Mass/volume__in_Serum_or_Plasma",
+      "importance": 0.0245
+    }
+  ]
+}

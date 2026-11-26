@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #16324a;
+  --ink-soft: #4a6278;
+  --paper: #f6f8fa;
+  --surface: #ffffff;
+  --line: #d6dee6;
+  --action: #1d63a8;
+  --action-strong: #154d84;
+  --tier-none: #c4874d;
+  --tier-mild: #b06430;
+  --tier-moderate: #924221;
+  --tier-severe: #6b2714;
+  --src-extracted: #1d63a8;
+  --src-corrected: #6a4bb5;
+  --src-manual: #2c7a64;
+  --danger: #b42318;
+}
+
+@theme inline {
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-line: var(--line);
+  --color-action: var(--action);
+  --color-action-strong: var(--action-strong);
+  --color-tier-none: var(--tier-none);
+  --color-tier-mild: var(--tier-mild);
+  --color-tier-moderate: var(--tier-moderate);
+  --color-tier-severe: var(--tier-severe);
+  --color-src-extracted: var(--src-extracted);
+  --color-src-corrected: var(--src-corrected);
+  --color-src-manual: var(--src-manual);
+  --color-danger: var(--danger);
+  --font-sans: var(--font-atkinson);
+  --font-display: var(--font-newsreader);
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-atkinson), system-ui, sans-serif;
+  font-feature-settings: "tnum" 1;
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 3px solid var(--action);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@utility field {
+  @apply w-full rounded-md border border-line bg-surface px-3 py-2 text-[15px] text-ink placeholder:text-ink-soft/60 focus:border-action focus:outline-none focus:ring-2 focus:ring-action/25;
+}
+
+@utility label {
+  @apply mb-1 block text-sm font-semibold text-ink;
+}
+
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-md px-4 py-2 text-[15px] font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-50;
+}
+
+@utility btn-primary {
+  @apply btn bg-action text-white hover:bg-action-strong;
+}
+
+@utility btn-secondary {
+  @apply btn border border-line bg-surface text-ink hover:border-ink-soft;
+}
+
+@utility btn-quiet {
+  @apply btn px-2 text-action hover:underline;
+}
+
+@utility panel {
+  @apply rounded-lg border border-line bg-surface;
+}
+
+@utility page-title {
+  @apply font-display text-[2rem] leading-tight font-medium tracking-tight text-ink;
+}
+
+@utility section-title {
+  @apply text-lg font-bold text-ink;
+}
