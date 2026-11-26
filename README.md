@@ -4,10 +4,6 @@ Patient-facing research prototype that estimates drug–drug interaction (DDI) r
 patient**. Patients upload a blood/lab report, review and correct what was extracted, keep a medication list, and
 run a trained XGBoost model on their longitudinal record.
 
-> [!WARNING]
-> Research prototype trained on synthetic (Synthea) patients. It is **not** a medical device, is not clinically
-> validated, and must not be used to make decisions about medicines.
-
 ## Features
 
 * **Report extraction:** text PDFs, scans and photos. Scans are read with local Tesseract OCR, then checked by Gemini.
